@@ -1,0 +1,248 @@
+\hypertarget{classrouteCipher}{}\doxysection{Класс route\+Cipher}
+\label{classrouteCipher}\index{routeCipher@{routeCipher}}
+
+
+Класс для шифрования методом табличной перестановки  
+
+
+
+
+{\ttfamily \#include $<$route\+Cipher.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classrouteCipher_ac0d686aa3a9f9ca950809b79741e7d2b}{route\+Cipher}} ()=delete
+\begin{DoxyCompactList}\small\item\em Удаленный конструктор по умолчанию \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classrouteCipher_aa3f810f10c694deac13302d59a5d788d}{route\+Cipher}} (int cols)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметром \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classrouteCipher_a2cbe7ebd81a6e2cd23a5bf7f432d6592}{encrypt}} (const std\+::wstring \&text)
+\begin{DoxyCompactList}\small\item\em Шифрование текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classrouteCipher_a3a783275fd59cac6bf4904568111778a}{decrypt}} (const std\+::wstring \&text)
+\begin{DoxyCompactList}\small\item\em Дешифрование текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classrouteCipher_a93e4bad1a4be455654e18f02726734b7}{validate\+Columns}} (int cols)
+\begin{DoxyCompactList}\small\item\em Валидация количества столбцов \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classrouteCipher_aa954b567d7cafbce24372f6ee97f2686}{get\+Valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classrouteCipher_a46a9615b88620de102ba9df4ac070139}{get\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация зашифрованного текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classrouteCipher_ad89026145f29bbc8458bb64c5c46181d}{columns}}
+\begin{DoxyCompactList}\small\item\em Количество столбцов в таблице \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для шифрования методом табличной перестановки 
+
+Реализует маршрутную перестановку с чтением по столбцам \begin{DoxyWarning}{Предупреждения}
+Реализация для русского алфавита 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classrouteCipher_ac0d686aa3a9f9ca950809b79741e7d2b}\label{classrouteCipher_ac0d686aa3a9f9ca950809b79741e7d2b}} 
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{routeCipher()}{routeCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily route\+Cipher\+::route\+Cipher (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Удаленный конструктор по умолчанию 
+
+\mbox{\Hypertarget{classrouteCipher_aa3f810f10c694deac13302d59a5d788d}\label{classrouteCipher_aa3f810f10c694deac13302d59a5d788d}} 
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{routeCipher()}{routeCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily route\+Cipher\+::route\+Cipher (\begin{DoxyParamCaption}\item[{int}]{cols }\end{DoxyParamCaption})}
+
+
+
+Конструктор с параметром 
+
+Конструктор класса \mbox{\hyperlink{classrouteCipher}{route\+Cipher}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em cols} & Количество столбцов для перестановки \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если количество столбцов невалидно\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em cols} & Количество столбцов \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если количество столбцов невалидно \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classrouteCipher_a3a783275fd59cac6bf4904568111778a}\label{classrouteCipher_a3a783275fd59cac6bf4904568111778a}} 
+\index{routeCipher@{routeCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring route\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Дешифрование текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Текст для дешифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если текст невалиден \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classrouteCipher_a2cbe7ebd81a6e2cd23a5bf7f432d6592}\label{classrouteCipher_a2cbe7ebd81a6e2cd23a5bf7f432d6592}} 
+\index{routeCipher@{routeCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring route\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Шифрование текста 
+
+Шифрование текста методом табличной перестановки
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Текст для шифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если текст невалиден \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classrouteCipher_a46a9615b88620de102ba9df4ac070139}\label{classrouteCipher_a46a9615b88620de102ba9df4ac070139}} 
+\index{routeCipher@{routeCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::wstring route\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация зашифрованного текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидированный шифротекст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если текст невалиден \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classrouteCipher_aa954b567d7cafbce24372f6ee97f2686}\label{classrouteCipher_aa954b567d7cafbce24372f6ee97f2686}} 
+\index{routeCipher@{routeCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::wstring route\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Очищенный текст в верхнем регистре 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если текст пустой или не содержит букв\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Очищенный текст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если текст невалиден \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classrouteCipher_a93e4bad1a4be455654e18f02726734b7}\label{classrouteCipher_a93e4bad1a4be455654e18f02726734b7}} 
+\index{routeCipher@{routeCipher}!validateColumns@{validateColumns}}
+\index{validateColumns@{validateColumns}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{validateColumns()}{validateColumns()}}
+{\footnotesize\ttfamily void route\+Cipher\+::validate\+Columns (\begin{DoxyParamCaption}\item[{int}]{cols }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация количества столбцов 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em cols} & Количество столбцов \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если количество столбцов невалидно\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em cols} & Количество столбцов для проверки \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classroute__cipher__error}{route\+\_\+cipher\+\_\+error}}} & Если количество столбцов невалидно \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classrouteCipher_ad89026145f29bbc8458bb64c5c46181d}\label{classrouteCipher_ad89026145f29bbc8458bb64c5c46181d}} 
+\index{routeCipher@{routeCipher}!columns@{columns}}
+\index{columns@{columns}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{columns}{columns}}
+{\footnotesize\ttfamily int route\+Cipher\+::columns\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Количество столбцов в таблице 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+laba4\+\_\+2/\mbox{\hyperlink{routeCipher_8h}{route\+Cipher.\+h}}\item 
+laba4\+\_\+2/\mbox{\hyperlink{routeCipher_8cpp}{route\+Cipher.\+cpp}}\end{DoxyCompactItemize}

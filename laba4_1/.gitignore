@@ -1,0 +1,51 @@
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Файлы редакторов
+*.swp
+*.swo
+*~
+~$*
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Java
+*.class
+*.jar
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.out
+
+# Сборка
+dist/
+build/
+out/
+
+# Логи
+*.log
+
+# Системные и временные файлы
+*.tmp
+temp/
+tmp/
+
+# IDE
+.project
+.classpath
+.settings/

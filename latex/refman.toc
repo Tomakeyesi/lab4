@@ -1,0 +1,90 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\babel@toc {russian}{}
+\contentsline {chapter}{\numberline {1}Иерархический список классов}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Иерархия классов}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Алфавитный указатель классов}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Классы}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Список файлов}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Файлы}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Классы}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Класс cipher\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}error}{7}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Подробное описание}{8}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Конструктор(ы)}{8}{subsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.2.1}cipher\_error()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{8}{subsubsection.4.1.2.1}%
+\contentsline {subsubsection}{\numberline {4.1.2.2}cipher\_error()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{8}{subsubsection.4.1.2.2}%
+\contentsline {section}{\numberline {4.2}Класс mod\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Alpha\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher}{9}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Подробное описание}{9}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Конструктор(ы)}{10}{subsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.2.1}modAlphaCipher()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{10}{subsubsection.4.2.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2.2}modAlphaCipher()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{10}{subsubsection.4.2.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Методы}{10}{subsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {4.2.3.1}convert()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{10}{subsubsection.4.2.3.1}%
+\contentsline {subsubsection}{\numberline {4.2.3.2}convert()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{11}{subsubsection.4.2.3.2}%
+\contentsline {subsubsection}{\numberline {4.2.3.3}decrypt()}{11}{subsubsection.4.2.3.3}%
+\contentsline {subsubsection}{\numberline {4.2.3.4}encrypt()}{12}{subsubsection.4.2.3.4}%
+\contentsline {subsubsection}{\numberline {4.2.3.5}getValidCipherText()}{13}{subsubsection.4.2.3.5}%
+\contentsline {subsubsection}{\numberline {4.2.3.6}getValidKey()}{13}{subsubsection.4.2.3.6}%
+\contentsline {subsubsection}{\numberline {4.2.3.7}getValidOpenText()}{14}{subsubsection.4.2.3.7}%
+\contentsline {subsection}{\numberline {4.2.4}Данные класса}{15}{subsection.4.2.4}%
+\contentsline {subsubsection}{\numberline {4.2.4.1}alphaNum}{15}{subsubsection.4.2.4.1}%
+\contentsline {subsubsection}{\numberline {4.2.4.2}key}{15}{subsubsection.4.2.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.4.3}numAlpha}{15}{subsubsection.4.2.4.3}%
+\contentsline {section}{\numberline {4.3}Класс route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cipher\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}error}{16}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Подробное описание}{16}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Конструктор(ы)}{17}{subsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.2.1}route\_cipher\_error()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{17}{subsubsection.4.3.2.1}%
+\contentsline {subsubsection}{\numberline {4.3.2.2}route\_cipher\_error()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{17}{subsubsection.4.3.2.2}%
+\contentsline {section}{\numberline {4.4}Класс route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher}{17}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Подробное описание}{18}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Конструктор(ы)}{18}{subsection.4.4.2}%
+\contentsline {subsubsection}{\numberline {4.4.2.1}routeCipher()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{18}{subsubsection.4.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.4.2.2}routeCipher()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{18}{subsubsection.4.4.2.2}%
+\contentsline {subsection}{\numberline {4.4.3}Методы}{19}{subsection.4.4.3}%
+\contentsline {subsubsection}{\numberline {4.4.3.1}decrypt()}{19}{subsubsection.4.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.4.3.2}encrypt()}{19}{subsubsection.4.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.4.3.3}getValidCipherText()}{20}{subsubsection.4.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.4.3.4}getValidOpenText()}{20}{subsubsection.4.4.3.4}%
+\contentsline {subsubsection}{\numberline {4.4.3.5}validateColumns()}{21}{subsubsection.4.4.3.5}%
+\contentsline {subsection}{\numberline {4.4.4}Данные класса}{22}{subsection.4.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.4.1}columns}{22}{subsubsection.4.4.4.1}%
+\contentsline {chapter}{\numberline {5}Файлы}{23}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/.d}{23}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/.d}{23}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Release/.d}{23}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/main.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{23}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/main.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{23}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Release/main.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{23}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/mod\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Alpha\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{23}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/mod\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Alpha\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}test.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{23}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/main.cpp}{23}{section.5.9}%
+\contentsline {subsection}{\numberline {5.9.1}Подробное описание}{24}{subsection.5.9.1}%
+\contentsline {subsection}{\numberline {5.9.2}Функции}{25}{subsection.5.9.2}%
+\contentsline {subsubsection}{\numberline {5.9.2.1}clearScreen()}{25}{subsubsection.5.9.2.1}%
+\contentsline {subsubsection}{\numberline {5.9.2.2}getCipherTextFromUser()}{25}{subsubsection.5.9.2.2}%
+\contentsline {subsubsection}{\numberline {5.9.2.3}getKeyFromUser()}{26}{subsubsection.5.9.2.3}%
+\contentsline {subsubsection}{\numberline {5.9.2.4}getOpenTextFromUser()}{26}{subsubsection.5.9.2.4}%
+\contentsline {subsubsection}{\numberline {5.9.2.5}main()}{26}{subsubsection.5.9.2.5}%
+\contentsline {subsubsection}{\numberline {5.9.2.6}showExample()}{26}{subsubsection.5.9.2.6}%
+\contentsline {subsubsection}{\numberline {5.9.2.7}showMenu()}{26}{subsubsection.5.9.2.7}%
+\contentsline {subsubsection}{\numberline {5.9.2.8}string\_to\_wstring()}{26}{subsubsection.5.9.2.8}%
+\contentsline {subsubsection}{\numberline {5.9.2.9}wstring\_to\_string()}{27}{subsubsection.5.9.2.9}%
+\contentsline {section}{\numberline {5.10}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/main.cpp}{27}{section.5.10}%
+\contentsline {subsection}{\numberline {5.10.1}Подробное описание}{28}{subsection.5.10.1}%
+\contentsline {subsection}{\numberline {5.10.2}Функции}{29}{subsection.5.10.2}%
+\contentsline {subsubsection}{\numberline {5.10.2.1}clearScreen()}{29}{subsubsection.5.10.2.1}%
+\contentsline {subsubsection}{\numberline {5.10.2.2}getCipherTextFromUser()}{29}{subsubsection.5.10.2.2}%
+\contentsline {subsubsection}{\numberline {5.10.2.3}getColumnsFromUser()}{29}{subsubsection.5.10.2.3}%
+\contentsline {subsubsection}{\numberline {5.10.2.4}getOpenTextFromUser()}{29}{subsubsection.5.10.2.4}%
+\contentsline {subsubsection}{\numberline {5.10.2.5}main()}{30}{subsubsection.5.10.2.5}%
+\contentsline {subsubsection}{\numberline {5.10.2.6}showExample()}{30}{subsubsection.5.10.2.6}%
+\contentsline {subsubsection}{\numberline {5.10.2.7}showMenu()}{30}{subsubsection.5.10.2.7}%
+\contentsline {subsubsection}{\numberline {5.10.2.8}string\_to\_wstring()}{30}{subsubsection.5.10.2.8}%
+\contentsline {section}{\numberline {5.11}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/mod\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Alpha\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.cpp}{31}{section.5.11}%
+\contentsline {subsection}{\numberline {5.11.1}Функции}{31}{subsection.5.11.1}%
+\contentsline {subsubsection}{\numberline {5.11.1.1}loc()}{31}{subsubsection.5.11.1.1}%
+\contentsline {section}{\numberline {5.12}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}1/mod\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Alpha\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.h}{31}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Debug/route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{32}{section.5.13}%
+\contentsline {section}{\numberline {5.14}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Release/route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.cpp.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}o.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}d}{32}{section.5.14}%
+\contentsline {section}{\numberline {5.15}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.cpp}{32}{section.5.15}%
+\contentsline {section}{\numberline {5.16}Файл laba4\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}2/route\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Cipher.h}{33}{section.5.16}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyre \cyrd \cyrm \cyre \cyrt \cyrn \cyrery \cyrishrt \ \cyru \cyrk \cyra \cyrz \cyra \cyrt \cyre \cyrl \cyrsftsn }}{35}{section*.26}%

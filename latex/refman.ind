@@ -1,0 +1,140 @@
+\begin{theindex}
+
+  \item {alphaNum}
+    \subitem {modAlphaCipher}, \hyperpage{15}
+
+  \indexspace
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{8}
+  \item {clearScreen}
+    \subitem {main.cpp}, \hyperpage{25}, \hyperpage{29}
+  \item {columns}
+    \subitem {routeCipher}, \hyperpage{22}
+  \item {convert}
+    \subitem {modAlphaCipher}, \hyperpage{10, 11}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+    \subitem {routeCipher}, \hyperpage{19}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+    \subitem {routeCipher}, \hyperpage{19}
+
+  \indexspace
+
+  \item {getCipherTextFromUser}
+    \subitem {main.cpp}, \hyperpage{25}, \hyperpage{29}
+  \item {getColumnsFromUser}
+    \subitem {main.cpp}, \hyperpage{29}
+  \item {getKeyFromUser}
+    \subitem {main.cpp}, \hyperpage{25}
+  \item {getOpenTextFromUser}
+    \subitem {main.cpp}, \hyperpage{26}, \hyperpage{29}
+  \item {getValidCipherText}
+    \subitem {modAlphaCipher}, \hyperpage{13}
+    \subitem {routeCipher}, \hyperpage{20}
+  \item {getValidKey}
+    \subitem {modAlphaCipher}, \hyperpage{13}
+  \item {getValidOpenText}
+    \subitem {modAlphaCipher}, \hyperpage{14}
+    \subitem {routeCipher}, \hyperpage{20}
+
+  \indexspace
+
+  \item {key}
+    \subitem {modAlphaCipher}, \hyperpage{15}
+
+  \indexspace
+
+  \item {laba4\_1/Debug/.d}, \hyperpage{23}
+  \item {laba4\_1/Debug/main.cpp.o.d}, \hyperpage{23}
+  \item {laba4\_1/Debug/modAlphaCipher.cpp.o.d}, \hyperpage{23}
+  \item {laba4\_1/Debug/modAlphaCipher\_test.cpp.o.d}, \hyperpage{23}
+  \item {laba4\_1/main.cpp}, \hyperpage{23}
+  \item {laba4\_1/modAlphaCipher.cpp}, \hyperpage{31}
+  \item {laba4\_1/modAlphaCipher.h}, \hyperpage{31}
+  \item {laba4\_2/Debug/.d}, \hyperpage{23}
+  \item {laba4\_2/Debug/main.cpp.o.d}, \hyperpage{23}
+  \item {laba4\_2/Debug/routeCipher.cpp.o.d}, \hyperpage{32}
+  \item {laba4\_2/main.cpp}, \hyperpage{27}
+  \item {laba4\_2/Release/.d}, \hyperpage{23}
+  \item {laba4\_2/Release/main.cpp.o.d}, \hyperpage{23}
+  \item {laba4\_2/Release/routeCipher.cpp.o.d}, \hyperpage{32}
+  \item {laba4\_2/routeCipher.cpp}, \hyperpage{32}
+  \item {laba4\_2/routeCipher.h}, \hyperpage{33}
+  \item {loc}
+    \subitem {modAlphaCipher.cpp}, \hyperpage{31}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{26}, \hyperpage{29}
+  \item {main.cpp}
+    \subitem {clearScreen}, \hyperpage{25}, \hyperpage{29}
+    \subitem {getCipherTextFromUser}, \hyperpage{25}, \hyperpage{29}
+    \subitem {getColumnsFromUser}, \hyperpage{29}
+    \subitem {getKeyFromUser}, \hyperpage{25}
+    \subitem {getOpenTextFromUser}, \hyperpage{26}, \hyperpage{29}
+    \subitem {main}, \hyperpage{26}, \hyperpage{29}
+    \subitem {showExample}, \hyperpage{26}, \hyperpage{30}
+    \subitem {showMenu}, \hyperpage{26}, \hyperpage{30}
+    \subitem {string\_to\_wstring}, \hyperpage{26}, \hyperpage{30}
+    \subitem {wstring\_to\_string}, \hyperpage{27}
+  \item {modAlphaCipher}, \hyperpage{9}
+    \subitem {alphaNum}, \hyperpage{15}
+    \subitem {convert}, \hyperpage{10, 11}
+    \subitem {decrypt}, \hyperpage{11}
+    \subitem {encrypt}, \hyperpage{12}
+    \subitem {getValidCipherText}, \hyperpage{13}
+    \subitem {getValidKey}, \hyperpage{13}
+    \subitem {getValidOpenText}, \hyperpage{14}
+    \subitem {key}, \hyperpage{15}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+    \subitem {numAlpha}, \hyperpage{15}
+  \item {modAlphaCipher.cpp}
+    \subitem {loc}, \hyperpage{31}
+
+  \indexspace
+
+  \item {numAlpha}
+    \subitem {modAlphaCipher}, \hyperpage{15}
+
+  \indexspace
+
+  \item {route\_cipher\_error}, \hyperpage{16}
+    \subitem {route\_cipher\_error}, \hyperpage{17}
+  \item {routeCipher}, \hyperpage{17}
+    \subitem {columns}, \hyperpage{22}
+    \subitem {decrypt}, \hyperpage{19}
+    \subitem {encrypt}, \hyperpage{19}
+    \subitem {getValidCipherText}, \hyperpage{20}
+    \subitem {getValidOpenText}, \hyperpage{20}
+    \subitem {routeCipher}, \hyperpage{18}
+    \subitem {validateColumns}, \hyperpage{21}
+
+  \indexspace
+
+  \item {showExample}
+    \subitem {main.cpp}, \hyperpage{26}, \hyperpage{30}
+  \item {showMenu}
+    \subitem {main.cpp}, \hyperpage{26}, \hyperpage{30}
+  \item {string\_to\_wstring}
+    \subitem {main.cpp}, \hyperpage{26}, \hyperpage{30}
+
+  \indexspace
+
+  \item {validateColumns}
+    \subitem {routeCipher}, \hyperpage{21}
+
+  \indexspace
+
+  \item {wstring\_to\_string}
+    \subitem {main.cpp}, \hyperpage{27}
+
+\end{theindex}
